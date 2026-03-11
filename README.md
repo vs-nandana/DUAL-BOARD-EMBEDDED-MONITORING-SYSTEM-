@@ -126,6 +126,7 @@ The system exposes four hardware buttons, each mapped to a distinct function:
 | Temperature Sensor | Internal MCU sensor |
 | Inter-board Interface | Ethernet |
 | Display Interface | UART3 |
-| User Input | 4× onboard push buttons |
+| User Input | 4× push buttons |
+
 
 ![Hardware Interfacing Diagram](docs/hardware_diagram.jpeg)
