@@ -1,5 +1,5 @@
 # DUAL-BOARD-EMBEDDED-MONITORING-SYSTEM-
-This repository contains the STM32CubeIDE project files for a high-performance Dual-Core Embedded Monitoring System based on the STM32H755 Nucleo-144.
+This repository contains the STM32CubeIDE project files for a high-performance Dual-Core Embedded Monitoring System based on the STM32H755 Nucleo-144. The Board 1 contains all the data processing ( Cortex-M7) and the transmitter code (Cortex-M4).The Board 2 contains the receiver code.
 
 ## Overview
 

@@ -1,0 +1,5 @@
+/home/adila/Desktop/cubeide_projects/eth_rx/CM4/Core/Src/main.c:90:6:print_uart	1
+/home/adila/Desktop/cubeide_projects/eth_rx/CM4/Core/Src/main.c:95:6:udp_receive_callback	2
+/home/adila/Desktop/cubeide_projects/eth_rx/CM4/Core/Src/main.c:111:6:udp_server_init	2
+/home/adila/Desktop/cubeide_projects/eth_rx/CM4/Core/Src/main.c:128:5:main	16
+/home/adila/Desktop/cubeide_projects/eth_rx/CM4/Core/Src/main.c:277:6:Error_Handler	1

@@ -1,0 +1,5 @@
+/home/adila/Desktop/cubeide_projects/eth_rx/CM4/Core/Src/main.c:90:6:print_uart	16	static
+/home/adila/Desktop/cubeide_projects/eth_rx/CM4/Core/Src/main.c:95:6:udp_receive_callback	24	static
+/home/adila/Desktop/cubeide_projects/eth_rx/CM4/Core/Src/main.c:111:6:udp_server_init	8	static
+/home/adila/Desktop/cubeide_projects/eth_rx/CM4/Core/Src/main.c:128:5:main	80	static
+/home/adila/Desktop/cubeide_projects/eth_rx/CM4/Core/Src/main.c:277:6:Error_Handler	4	static,ignoring_inline_asm
